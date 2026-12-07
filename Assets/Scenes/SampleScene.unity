@@ -2586,7 +2586,7 @@ MonoBehaviour:
   - {fileID: 2083884743}
   - {fileID: 1742082042}
   - {fileID: 147310586}
-  targetCombination: 01010101y
+  targetCombination: 01000001y
   targetDoor: {fileID: 8624026}
   openDoorOnlyOnce: 1
   lockLeversOnSolved: 1
